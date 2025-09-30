@@ -16,6 +16,7 @@ const Explore = () => {
       }
 
       let location = await Location.getCurrentPositionAsync({});
+      console.log(location.coords);
       const { latitude, longitude } = location.coords;
 
       const url = `https://nominatim.openstreetmap.org/reverse?lat=${latitude}&lon=${longitude}&format=json`;
